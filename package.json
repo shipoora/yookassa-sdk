@@ -1,0 +1,32 @@
+{
+    "name": "yookassa-sdk",
+    "version": "0.1.0",
+    "description": "TypeScript SDK for YooKassa REST API v3. Zero dependencies, full types, retries, webhook validation.",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch",
+        "typecheck": "tsc --noEmit"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.0.0",
+        "typescript": "^5.7.0"
+    },
+    "keywords": [
+        "yookassa",
+        "payment",
+        "sdk",
+        "typescript",
+        "russia",
+        "54-fz"
+    ],
+    "license": "MIT"
+}
